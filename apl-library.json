@@ -1,0 +1,20 @@
+{
+  "name": "pytauargus",
+  "package": "pytauargus",
+  "version": "1.0.0",
+  "title": "مكتبة pytauargus للغة APL",
+  "description": "مكتبة pytauargus للغة APL. كلمات عربية للغة APL تلف حزمة pytauargus.",
+  "entry": "pytauargus_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pytauargus"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pytauargus"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pytauargus"
+}
